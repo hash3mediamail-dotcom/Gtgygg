@@ -1,0 +1,23 @@
+{
+  "name": "Hash3 Media",
+  "short_name": "Hash3",
+  "description": "Connect with friends, share photos and videos, watch Reels, and join Pages and Groups on Hash3 Media.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F0F2F5",
+  "theme_color": "#1877F2",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

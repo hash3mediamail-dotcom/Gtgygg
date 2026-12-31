@@ -1,0 +1,6 @@
+{
+  "name": "Hash3 Media",
+  "description": "Social media, short videos, Reels, real-time friend chat, Pages, Groups, and Android creator monetization powered by one shared backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
